@@ -5,6 +5,8 @@
 ### [Winstrap](http://winstrap.azurewebsites.net)
 The Bootstrap theme for Microsoft design language
 
+### [Oracle Alta UI](http://www.oracle.com/webfolder/ux/middleware/alta/index.html)
+
 ## Sdílecí odkazy
 
 ### [github.com/cshold/social-sharing-buttons](https://github.com/cshold/social-sharing-buttons)
@@ -22,3 +24,6 @@ Library for enabling users to authenticate themselves via their account in socia
 
 ### [PHP-ML](https://github.com/php-ai/php-ml)
 An interesting library for experimenting with Machine Learning, PHP-ML gives you an easy to use API for training your bot and making it do predictions based on input data. It offers a variety of different algorithms for pattern recognition and complex statistics calculations.
+
+## Nezařazeno
+

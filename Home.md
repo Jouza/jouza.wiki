@@ -13,7 +13,12 @@ tip od Martin Havelka
 ### [Sharingbuttons.io](http://sharingbuttons.io)
 Super fast and easy Social Media Sharing Buttons. No JavaScript. No tracking.
 
-## Různé
+## PHP knihovny - autentizace / autorizace
+
+### [Opauth](https://github.com/opauth/opauth
+Library for enabling users to authenticate themselves via their account in social networks or other services. Of course all the big names are available: Google, Facebook, Twitter, Github, Instagram, LinkedIn. Opauth is supported by many PHP frameworks so it can be easily integrated in most PHP apps.)
+
+## PHP knihovny - různé
 
 ### [PHP-ML](https://github.com/php-ai/php-ml)
 An interesting library for experimenting with Machine Learning, PHP-ML gives you an easy to use API for training your bot and making it do predictions based on input data. It offers a variety of different algorithms for pattern recognition and complex statistics calculations.

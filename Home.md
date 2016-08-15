@@ -15,7 +15,7 @@ Super fast and easy Social Media Sharing Buttons. No JavaScript. No tracking.
 
 ## PHP knihovny - autentizace / autorizace
 
-### [Opauth](https://github.com/opauth/opauth
+### [Opauth](https://github.com/opauth/opauth)
 Library for enabling users to authenticate themselves via their account in social networks or other services. Of course all the big names are available: Google, Facebook, Twitter, Github, Instagram, LinkedIn. Opauth is supported by many PHP frameworks so it can be easily integrated in most PHP apps.)
 
 ## PHP knihovny - různé

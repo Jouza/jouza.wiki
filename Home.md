@@ -9,6 +9,9 @@ The Bootstrap theme for Microsoft design language
 
 ## Efekty po najetí
 
+### [Hover Effect Ideas ](http://tympanus.net/Development/HoverEffectIdeas/)
+Úplná bomba. tympanus
+
 ### [Image Overlay Hover Effects With CSS3 Transitions](http://callmenick.com/_development/image-overlay-hover-effects/index.html)
 Tmavý překryv, uprostřed nachystané akční tlačítko. Jak překryv, tak tlačítko může být animované.
 

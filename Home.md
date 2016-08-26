@@ -7,6 +7,11 @@ The Bootstrap theme for Microsoft design language
 
 ### [Oracle Alta UI](http://www.oracle.com/webfolder/ux/middleware/alta/index.html)
 
+## Efekty po najetí
+
+### [Image Overlay Hover Effects With CSS3 Transitions](http://callmenick.com/_development/image-overlay-hover-effects/index.html)
+Tmavý překryv, uprostřed nachystané akční tlačítko. Jak překryv, tak tlačítko může být animované.
+
 ## Sdílecí odkazy
 
 ### [github.com/cshold/social-sharing-buttons](https://github.com/cshold/social-sharing-buttons)

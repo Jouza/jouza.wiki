@@ -18,6 +18,9 @@ Tmavý překryv, uprostřed nachystané akční tlačítko. Jak překryv, tak tl
 ### [Caption Hover Effects](http://tympanus.net/Tutorials/CaptionHoverEffects/)
 Efekty pro dodatečné informace, případně pro zobrazení dalších akcí. Pár je tam hodně zajímavých. tympanus
 
+### [Line Menu Styles](http://tympanus.net/Development/LineMenuStyles/)
+Efekty nad odkazy. Předpokládané použití do menu. Pár je tam hodně zajímavých. tympanus
+
 ### [Creative Link Effects](http://tympanus.net/Development/CreativeLinkEffects/)
 Efekty nad odkazy. Pár je tam hodně zajímavých. tympanus
 

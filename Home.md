@@ -47,5 +47,10 @@ Library for enabling users to authenticate themselves via their account in socia
 ### [PHP-ML](https://github.com/php-ai/php-ml)
 An interesting library for experimenting with Machine Learning, PHP-ML gives you an easy to use API for training your bot and making it do predictions based on input data. It offers a variety of different algorithms for pattern recognition and complex statistics calculations.
 
+## Nástroje
+
+### [CSV => SQL](http://codebeautify.org/csv-to-sql-converter)
+Richrd říká, že je to prý dobré.
+
 ## Nezařazeno
 

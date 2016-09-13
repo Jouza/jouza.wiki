@@ -7,6 +7,10 @@ The Bootstrap theme for Microsoft design language
 
 ### [Oracle Alta UI](http://www.oracle.com/webfolder/ux/middleware/alta/index.html)
 
+## Bootstrap rozšíření
+
+https://github.com/silviomoreto/bootstrap-select
+
 ## Efekty po najetí
 
 ### [Hover Effect Ideas](http://tympanus.net/Development/HoverEffectIdeas/)

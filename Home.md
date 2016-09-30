@@ -50,7 +50,13 @@ An interesting library for experimenting with Machine Learning, PHP-ML gives you
 ## Nástroje
 
 ### [CSV => SQL](http://codebeautify.org/csv-to-sql-converter)
-Richrd říká, že je to prý dobré.
+Richard říká, že je to prý dobré.
+
+## Favicon
+
+### [Generátor ikony/HTML](http://realfavicongenerator.net/)
+Zajímavé, po nahrání obrázku je tam spousta dalších nastavení, včetně možnosti komprimace a výstupů pro různé "technologie". (html5, xhtml, gulp, ...)
+
 
 ## Nezařazeno
 

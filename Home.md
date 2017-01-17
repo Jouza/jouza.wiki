@@ -11,6 +11,11 @@ The Bootstrap theme for Microsoft design language
 
 https://github.com/silviomoreto/bootstrap-select
 
+## Testování responsivního obsahu
+
+### [Re-view](http://re-view.emmet.io/
+Chrome extension. Více rozlišení naráz. Propisuje do všech "oken" skrolování, kliky, ...
+
 ## Efekty po najetí
 
 ### [Hover Effect Ideas](http://tympanus.net/Development/HoverEffectIdeas/)

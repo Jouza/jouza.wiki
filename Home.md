@@ -62,6 +62,10 @@ Richard říká, že je to prý dobré.
 ### [Generátor ikony/HTML](http://realfavicongenerator.net/)
 Zajímavé, po nahrání obrázku je tam spousta dalších nastavení, včetně možnosti komprimace a výstupů pro různé "technologie". (html5, xhtml, gulp, ...)
 
+## CSS
+
+### [Ukázky pěkných gradientů](https://webgradients.com/)
+
 
 ## Nezařazeno
 

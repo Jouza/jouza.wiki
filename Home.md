@@ -66,6 +66,9 @@ Zajímavé, po nahrání obrázku je tam spousta dalších nastavení, včetně 
 
 ### [Ukázky pěkných gradientů](https://webgradients.com/)
 
+## Emaily
+
+### [Generátor HTML pro pozadí emailů](https://backgrounds.cm/)
 
 ## Nezařazeno
 

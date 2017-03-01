@@ -66,6 +66,10 @@ Zajímavé, po nahrání obrázku je tam spousta dalších nastavení, včetně 
 
 ### [Ukázky pěkných gradientů](https://webgradients.com/)
 
+## SVG
+
+### [Seznam generátorů SVG pozadí](https://css-tricks.com/websites-generate-svg-patterns/)
+
 ## Emaily
 
 ### [Generátor HTML pro pozadí emailů](https://backgrounds.cm/)

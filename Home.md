@@ -89,6 +89,10 @@ Screenshoty
 ### [User-Agent Switcher for Chrome](https://chrome.google.com/webstore/detail/user-agent-switcher-for-c/djflhoibgkdhkhhcedjiklpkjnoahfmg)
 Přepínač user-agenta.
 
+## Google Search
+
+### [Cheatsheet pro hledání](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
+
 
 
 

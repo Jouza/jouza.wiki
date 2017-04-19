@@ -11,11 +11,6 @@ The Bootstrap theme for Microsoft design language
 
 https://github.com/silviomoreto/bootstrap-select
 
-## Testování responsivního obsahu
-
-### [Re-view](http://re-view.emmet.io/
-Chrome extension. Více rozlišení naráz. Propisuje do všech "oken" skrolování, kliky, ...
-
 ## Efekty po najetí
 
 ### [Hover Effect Ideas](http://tympanus.net/Development/HoverEffectIdeas/)
@@ -85,11 +80,15 @@ KeePass integrace do Chrome využívající KeePassHttp.
 ### [Lighthouse](https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk)
 Test výkonosti a chybovosti webu.
 
+#### [Re-view](https://chrome.google.com/webstore/detail/emmet-review/epejoicbhllgiimigokgjdoijnpaphdp)
+Testování responsivního obsahu. Více rozlišení naráz. Propisuje do všech "oken" skrolování, kliky, ...
+
 ### [Take Webpage Screenshots Entirely - FireShot](https://chrome.google.com/webstore/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg)
 Screenshoty
 
 ### [User-Agent Switcher for Chrome](https://chrome.google.com/webstore/detail/user-agent-switcher-for-c/djflhoibgkdhkhhcedjiklpkjnoahfmg)
 Přepínač user-agenta.
+
 
 
 

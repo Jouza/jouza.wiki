@@ -79,6 +79,9 @@ Zajímavé, po nahrání obrázku je tam spousta dalších nastavení, včetně 
 ### [DaVinci Tools](https://chrome.google.com/webstore/detail/davinci-tools/pekljbkpgnpphbkgjbfgiiclemodfpen)
 Rozšiřuje možnosti Google Analytics a Google Tag Manager
 
+### [ChromeIPass](https://chrome.google.com/webstore/detail/chromeipass/ompiailgknfdndiefoaoiligalphfdae)
+KeePass integrace do Chrome využívající KeePassHttp.
+
 ### [Lighthouse](https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk)
 Test výkonosti a chybovosti webu.
 
@@ -87,9 +90,6 @@ Screenshoty
 
 ### [User-Agent Switcher for Chrome](https://chrome.google.com/webstore/detail/user-agent-switcher-for-c/djflhoibgkdhkhhcedjiklpkjnoahfmg)
 Přepínač user-agenta.
-
-### [chromeIPass](https://chrome.google.com/webstore/detail/chromeipass/ompiailgknfdndiefoaoiligalphfdae)
-KeePass integrace do Chrome využívající KeePassHttp.
 
 
 

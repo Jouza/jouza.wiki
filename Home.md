@@ -74,11 +74,12 @@ Zajímavé, po nahrání obrázku je tam spousta dalších nastavení, včetně 
 
 ### [Generátor HTML pro pozadí emailů](https://backgrounds.cm/)
 
-## Nezařazeno
-
 ## Chrome extension
 
 ### [DaVinci Tools](https://chrome.google.com/webstore/detail/davinci-tools/pekljbkpgnpphbkgjbfgiiclemodfpen)
 Rozšiřuje možnosti Google Analytics a Google Tag Manager
+
+## Nezařazeno
+
 
 

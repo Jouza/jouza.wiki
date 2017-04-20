@@ -93,7 +93,10 @@ Přepínač user-agenta.
 
 ### [Cheatsheet pro hledání](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
 
+## [Vue.js](https://vuejs.org/)
+### https://medium.freecodecamp.com/vue-js-introduction-for-people-who-know-just-enough-jquery-to-get-by-eab5aa193d77
 
+https://medium.freecodecamp.com/vue-js-introduction-for-people-who-know-just-enough-jquery-to-get-by-eab5aa193d77
 
 
 ## Nezařazeno

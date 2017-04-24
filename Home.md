@@ -98,6 +98,11 @@ Přepínač user-agenta.
 
 https://medium.freecodecamp.com/vue-js-introduction-for-people-who-know-just-enough-jquery-to-get-by-eab5aa193d77
 
+## Commander/Průzkumník
+
+### [Doublecmd](https://doublecmd.sourceforge.io/)
+MartinV: Vypada to na funkcni nahradu TC. Funguje to na vsech platformach, a za mne to ma vsechno co TC. 
+
 
 ## Nezařazeno
 

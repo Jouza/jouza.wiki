@@ -28,6 +28,10 @@ Efekty nad odkazy. Předpokládané použití do menu. Pár je tam hodně zajím
 ### [Creative Link Effects](http://tympanus.net/Development/CreativeLinkEffects/)
 Efekty nad odkazy. Pár je tam hodně zajímavých. tympanus
 
+## JavaScript pluginy
+
+### [Split.js](https://nathancahill.github.io/Split.js/)
+Split.js is a lightweight, unopinionated utility for creating adjustable split views or panes.
 
 ## Sdílecí odkazy
 

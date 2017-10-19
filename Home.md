@@ -112,6 +112,13 @@ https://medium.freecodecamp.com/vue-js-introduction-for-people-who-know-just-eno
 ### [Doublecmd](https://doublecmd.sourceforge.io/)
 MartinV: Vypada to na funkcni nahradu TC. Funguje to na vsech platformach, a za mne to ma vsechno co TC. 
 
+## Testování
+
+### [sideex.org](http://sideex.org/)
+In a word, SideeX is an extended version of Selenium IDE with a number of expanded automation capabilities.
+
+### [www.katalon.com](https://www.katalon.com/)
+Katalon Studio is a better solution than Selenium based open source frameworks
 
 ## Nezařazeno
 

@@ -144,5 +144,8 @@ Katalon Studio is a better solution than Selenium based open source frameworks
 ### [PEACHPIE](https://www.peachpie.io/)
 Open-Source PHP Compiler to .NET
 
+### [Seznam zajímavých zdrojů pro frontend designery](https://github.com/martinpesout/frontend-resources/blob/master/README.md)
+
+
 
 

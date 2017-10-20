@@ -13,6 +13,10 @@ The Bootstrap theme for Microsoft design language
 
 https://github.com/silviomoreto/bootstrap-select
 
+## Dokumentace
+
+https://github.com/lord/slate
+
 ## Efekty po najetí
 
 ### [Hover Effect Ideas](http://tympanus.net/Development/HoverEffectIdeas/)

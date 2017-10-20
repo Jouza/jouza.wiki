@@ -48,8 +48,14 @@ Moc pěkné povídání o "základedech" JS dnešní doby. Promise, ...
 ### [Split.js](https://nathancahill.github.io/Split.js/)
 Split.js is a lightweight, unopinionated utility for creating adjustable split views or panes.
 
+## JavaScript - lazy loading
+
 ### [LAZY LOADING IMAGES](https://deanhume.com/Home/BlogPost/lazy-loading-images-using-intersection-observer/10163)
 LAZY LOADING IMAGES USING INTERSECTION OBSERVER
+
+### [lozad.js](https://github.com/ApoorvSaxena/lozad.js)
+Highly performant, light ~0.7kb and configurable lazy loader in pure JS with no dependencies for responsive images, iframes and more https://apoorv.pro/lozad.js/demo/
+
 
 ## Sdílecí odkazy
 

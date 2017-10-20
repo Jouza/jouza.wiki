@@ -28,6 +28,10 @@ Efekty nad odkazy. Předpokládané použití do menu. Pár je tam hodně zajím
 ### [Creative Link Effects](http://tympanus.net/Development/CreativeLinkEffects/)
 Efekty nad odkazy. Pár je tam hodně zajímavých. tympanus
 
+## Fotogalerie
+
+### [photoswipe](http://photoswipe.com/)
+
 ## Javascript
 
 ### [modern-js-cheatsheet](https://github.com/mbeaudru/modern-js-cheatsheet/blob/master/readme.md)

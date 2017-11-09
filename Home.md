@@ -38,6 +38,10 @@ Efekty nad odkazy. Pár je tam hodně zajímavých. tympanus
 
 ### [photoswipe](http://photoswipe.com/)
 
+## Git
+
+### [Flight rules for git](https://github.com/k88hudson/git-flight-rules/blob/master/README.md)
+
 ## Javascript
 
 ### [modern-js-cheatsheet](https://github.com/mbeaudru/modern-js-cheatsheet/blob/master/readme.md)

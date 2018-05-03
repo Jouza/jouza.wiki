@@ -93,6 +93,8 @@ Zajímavé, po nahrání obrázku je tam spousta dalších nastavení, včetně 
 
 ### [Ukázky pěkných gradientů](https://webgradients.com/)
 
+### Ukotvená patička (https://css-tricks.com/couple-takes-sticky-footer/)
+
 ## SVG
 
 ### [Seznam generátorů SVG pozadí](https://css-tricks.com/websites-generate-svg-patterns/)

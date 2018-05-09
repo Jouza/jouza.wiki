@@ -47,6 +47,14 @@ Efekty nad odkazy. Pár je tam hodně zajímavých. tympanus
 ### [modern-js-cheatsheet](https://github.com/mbeaudru/modern-js-cheatsheet/blob/master/readme.md)
 Moc pěkné povídání o "základedech" JS dnešní doby. Promise, ...
 
+## JavaScript - grafové knihovny
+
+### [cytoscape.js](http://js.cytoscape.org/)
+Graph theory / network library for analysis and visualisation
+
+### [sigmajs.org](http://sigmajs.org/)
+Sigma is a JavaScript library dedicated to graph drawing. It makes easy to publish networks on Web pages, and allows developers to integrate network exploration in rich Web applications.
+
 ## JavaScript pluginy
 
 ### [Split.js](https://nathancahill.github.io/Split.js/)

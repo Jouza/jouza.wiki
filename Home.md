@@ -107,6 +107,8 @@ Zajímavé, po nahrání obrázku je tam spousta dalších nastavení, včetně 
 
 ### [Seznam generátorů SVG pozadí](https://css-tricks.com/websites-generate-svg-patterns/)
 
+### [Online optimalizace SVG](https://jakearchibald.github.io/svgomg/)
+
 ## Emaily
 
 ### [Generátor HTML pro pozadí emailů](https://backgrounds.cm/)

@@ -42,6 +42,11 @@ Efekty nad odkazy. Pár je tam hodně zajímavých. tympanus
 
 ### [Flight rules for git](https://github.com/k88hudson/git-flight-rules/blob/master/README.md)
 
+## Ikony (sady)
+
+### [Iconsvg](https://iconsvg.xyz/)
+Inline SVG ikony s online možností nastavení (velikost, tloušŤka, zakončení, ...)
+
 ## Javascript
 
 ### [modern-js-cheatsheet](https://github.com/mbeaudru/modern-js-cheatsheet/blob/master/readme.md)

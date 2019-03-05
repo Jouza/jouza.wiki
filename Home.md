@@ -11,7 +11,17 @@ The Bootstrap theme for Microsoft design language
 
 ## Bootstrap rozšíření
 
+## Bootstrap Select
+
 https://github.com/silviomoreto/bootstrap-select
+
+## Radio
+
+http://flatlogic.github.io/awesome-bootstrap-checkbox/demo/1.0.0/
+
+## Tabulka řadící a filtrovací
+
+https://bootstrap-table.com/
 
 ## Dokumentace
 

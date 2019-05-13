@@ -29,6 +29,10 @@ https://github.com/lord/slate
 
 ## Efekty po najetí
 
+
+### [Beautifully simple click-to-copy CSS effects](https://cssfx.dev/)
+**13.5.2019** - není to úplně nejlepší, ale něco se tam použít dá
+
 ### [Hover Effect Ideas](http://tympanus.net/Development/HoverEffectIdeas/)
 Úplná bomba. tympanus
 

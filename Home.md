@@ -120,6 +120,8 @@ Zajímavé, po nahrání obrázku je tam spousta dalších nastavení, včetně 
 
 ### [Ukázky pěkných gradientů](https://webgradients.com/)
 
+### [Další gradienty ke zkopírování](https://www.gradientmagic.com/)
+
 ### Ukotvená patička (https://css-tricks.com/couple-takes-sticky-footer/)
 
 ## SVG

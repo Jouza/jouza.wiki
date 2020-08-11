@@ -61,6 +61,9 @@ Efekty nad odkazy. Pár je tam hodně zajímavých. tympanus
 ### [Iconsvg](https://iconsvg.xyz/)
 Inline SVG ikony s online možností nastavení (velikost, tloušŤka, zakončení, ...)
 
+### [Systemuicons](https://systemuicons.com/)
+Docela pěkné ikony, snad zadarmo.
+
 ## Javascript
 
 ### [modern-js-cheatsheet](https://github.com/mbeaudru/modern-js-cheatsheet/blob/master/readme.md)
